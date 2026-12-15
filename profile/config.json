@@ -1,0 +1,190 @@
+{
+  "username": "ali-ulu",
+  "name": "ALI ULU",
+  "role": "AI developer, founder of ai-ulu. Websites AI search can find, memory and trust layers for agents.",
+  "location": "Türkiye",
+  "about": [
+    {
+      "message": "building ai-ulu.com: websites made visible to AI search",
+      "date": "today"
+    },
+    {
+      "message": "learning agent memory + judgment layers (LEVH, HUQAN)",
+      "date": "this week"
+    },
+    {
+      "message": "building lara, a personal video studio in Rust",
+      "date": "this month"
+    },
+    {
+      "message": "started ai-ulu.com, goal: 100 clients",
+      "date": "Dec 2026"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Vercel",
+      "icon": "vercel"
+    },
+    {
+      "name": "Claude",
+      "icon": "claude"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Rust",
+      "icon": "rust"
+    },
+    {
+      "name": "Go",
+      "icon": "go"
+    },
+    {
+      "name": "Cloudflare",
+      "icon": "cloudflare"
+    },
+    {
+      "name": "Codex",
+      "icon": "codex"
+    },
+    {
+      "name": "Antigravity",
+      "icon": "antigravity"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "ai-ulu.com",
+      "url": "https://github.com/ali-ulu/ai-ulu.com",
+      "description": "Web studio site. Fast pages that AI assistants can read, cite and recommend.",
+      "language": "JavaScript",
+      "tags": [
+        "seo",
+        "geo",
+        "web"
+      ]
+    },
+    {
+      "repo": "huqan",
+      "url": "https://github.com/ali-ulu/huqan",
+      "description": "Local-first verification layer for AI agents: evidence, policy gates and auditable receipts.",
+      "language": "JavaScript",
+      "tags": [
+        "ai",
+        "governance"
+      ]
+    },
+    {
+      "repo": "levh",
+      "url": "https://github.com/ali-ulu/levh",
+      "description": "Shared memory layer for AI coding tools. Local-first and MCP-native.",
+      "language": "Python",
+      "tags": [
+        "ai",
+        "memory",
+        "mcp"
+      ]
+    },
+    {
+      "repo": "lara",
+      "url": "https://github.com/ali-ulu/lara",
+      "description": "Lara Studio: a personal viral video OS.",
+      "language": "Rust",
+      "tags": [
+        "video",
+        "axum"
+      ]
+    },
+    {
+      "repo": "nvidia-cli",
+      "url": "https://github.com/ali-ulu/nvidia-cli",
+      "description": "Small, dependency-free Go CLI for the NVIDIA NIM API.",
+      "language": "Go",
+      "tags": [
+        "cli",
+        "llm"
+      ]
+    },
+    {
+      "repo": "ai-ulu",
+      "url": "https://github.com/ali-ulu/ai-ulu",
+      "description": "Forma: a liquid particle studio design, published on GitHub Pages.",
+      "language": "JavaScript",
+      "tags": [
+        "design",
+        "webgl"
+      ]
+    },
+    {
+      "repo": "datahub",
+      "url": "https://github.com/ali-ulu/datahub",
+      "description": "Zero-cost local data gateway: API discovery, keyword radar and a lead studio.",
+      "language": "Python",
+      "tags": [
+        "rust",
+        "python",
+        "leads"
+      ]
+    },
+    {
+      "repo": "ai-team",
+      "url": "https://github.com/ali-ulu/ai-team",
+      "description": "Team of AI agents working together, written in Rust.",
+      "language": "Rust",
+      "tags": [
+        "ai",
+        "agents"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://instagram.com/lara.cinematic"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/ali-ulu"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/ali-ulu-777"
+    },
+    {
+      "label": "Email",
+      "icon": "mail",
+      "url": "mailto:aliulu@ai-ulu.com"
+    }
+  ],
+  "photoDarkBg": true
+}
